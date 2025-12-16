@@ -1,0 +1,21 @@
+{
+  "files": {
+    "main.css": "/pinkweb/static/css/main.0eafc9fc.css",
+    "main.js": "/pinkweb/static/js/main.7d35c4ce.js",
+    "static/js/453.041ee981.chunk.js": "/pinkweb/static/js/453.041ee981.chunk.js",
+    "static/media/desktopbanner.png": "/pinkweb/static/media/desktopbanner.0939e7c4d3ebc30d894d.png",
+    "static/media/jacket.jpg": "/pinkweb/static/media/jacket.66fdc36ad5ed46a26c0d.jpg",
+    "static/media/jewelry.jpg": "/pinkweb/static/media/jewelry.a1c3329c2570d54a9d99.jpg",
+    "static/media/bag.jpg": "/pinkweb/static/media/bag.611c83e9bded3d8ae899.jpg",
+    "static/media/mobilebanner.png": "/pinkweb/static/media/mobilebanner.34d600b2ad8c6d71222f.png",
+    "static/media/makeup.jpg": "/pinkweb/static/media/makeup.05bc863e88c720c63023.jpg",
+    "index.html": "/pinkweb/index.html",
+    "main.0eafc9fc.css.map": "/pinkweb/static/css/main.0eafc9fc.css.map",
+    "main.7d35c4ce.js.map": "/pinkweb/static/js/main.7d35c4ce.js.map",
+    "453.041ee981.chunk.js.map": "/pinkweb/static/js/453.041ee981.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.0eafc9fc.css",
+    "static/js/main.7d35c4ce.js"
+  ]
+}
